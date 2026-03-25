@@ -1,0 +1,374 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell,
+    Noto Sans, sans-serif;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+.app {
+  height: 100%;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  background: radial-gradient(1200px 600px at 20% 0%, #1a2a3a 0%, #0b0f16 60%);
+  color: #e8eef6;
+}
+
+.header {
+  padding: 18px 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(6px);
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.subtitle {
+  margin-top: 4px;
+  color: rgba(232, 238, 246, 0.72);
+  font-size: 13px;
+}
+
+.content {
+  padding: 16px;
+  display: grid;
+}
+
+.gameLayout {
+  display: grid;
+  grid-template-columns: 420px 1fr;
+  gap: 14px;
+  align-items: start;
+}
+
+.hud {
+  padding: 14px;
+  overflow: auto;
+  height: min(70vh, 720px);
+}
+
+.scene {
+  display: grid;
+}
+
+.hudTop {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.statRow {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.stat {
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 14px;
+  padding: 10px 12px;
+  background: rgba(0, 0, 0, 0.18);
+}
+
+.statLabel {
+  font-size: 12px;
+  color: rgba(232, 238, 246, 0.7);
+}
+
+.statValue {
+  margin-top: 2px;
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+}
+
+.timer {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 14px;
+  padding: 10px 12px;
+  background: rgba(255, 255, 255, 0.04);
+  min-width: 120px;
+  text-align: right;
+}
+
+.timerDanger {
+  border-color: rgba(255, 82, 82, 0.45);
+  box-shadow: 0 0 0 3px rgba(255, 82, 82, 0.12);
+}
+
+.timerLabel {
+  font-size: 12px;
+  color: rgba(232, 238, 246, 0.7);
+}
+
+.timerValue {
+  margin-top: 2px;
+  font-size: 20px;
+  font-weight: 900;
+}
+
+.card {
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 16px;
+  background: rgba(0, 0, 0, 0.14);
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+
+.cardTitle {
+  padding: 10px 12px;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.cardBody {
+  padding: 12px;
+}
+
+.muted {
+  color: rgba(232, 238, 246, 0.7);
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.orderName {
+  font-weight: 900;
+  font-size: 16px;
+}
+
+.orderMeta {
+  margin-top: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 9px;
+  border-radius: 999px;
+  font-size: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.pillWarn {
+  border-color: rgba(255, 140, 0, 0.55);
+  background: rgba(255, 140, 0, 0.10);
+}
+
+.pillSoft {
+  border-color: rgba(99, 179, 237, 0.55);
+  background: rgba(99, 179, 237, 0.10);
+}
+
+.ruleBlock {
+  margin-top: 10px;
+}
+
+.ruleTitle {
+  font-size: 12px;
+  color: rgba(232, 238, 246, 0.75);
+  margin-bottom: 6px;
+}
+
+.ruleChips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  padding: 6px 10px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  background: rgba(0, 0, 0, 0.20);
+  font-size: 12px;
+}
+
+.chipSoft {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.actions {
+  margin-top: 10px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.btn {
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.04);
+  color: #e8eef6;
+  padding: 10px 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: rgba(255, 255, 255, 0.07);
+}
+
+.btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.btnPrimary {
+  background: rgba(255, 107, 53, 0.22);
+  border-color: rgba(255, 107, 53, 0.55);
+}
+
+.ingredientGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.ingBtn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 10px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(0, 0, 0, 0.16);
+  color: #e8eef6;
+  cursor: pointer;
+  text-align: left;
+}
+
+.ingBtn:hover {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.ingBtn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.swatch {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  flex: 0 0 auto;
+}
+
+.plateGrid {
+  display: grid;
+  gap: 8px;
+}
+
+.plateItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 10px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.03);
+  color: #e8eef6;
+  cursor: pointer;
+}
+
+.plateItem:hover {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.plateRemove {
+  margin-left: auto;
+  opacity: 0.65;
+  font-weight: 900;
+}
+
+.result {
+  margin-top: 12px;
+  border-radius: 14px;
+  padding: 10px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(0, 0, 0, 0.18);
+}
+
+.resultOk {
+  border-color: rgba(66, 255, 179, 0.4);
+  background: rgba(66, 255, 179, 0.08);
+}
+
+.resultBad {
+  border-color: rgba(255, 82, 82, 0.4);
+  background: rgba(255, 82, 82, 0.08);
+}
+
+.resultTitle {
+  font-weight: 900;
+}
+
+.resultBody {
+  margin-top: 6px;
+  color: rgba(232, 238, 246, 0.8);
+  font-size: 13px;
+}
+
+.resultList {
+  margin: 8px 0 0;
+  padding-left: 16px;
+  color: rgba(232, 238, 246, 0.85);
+  font-size: 13px;
+}
+
+.hintStrong {
+  font-weight: 900;
+  margin-left: 6px;
+}
+
+@media (max-width: 980px) {
+  .gameLayout {
+    grid-template-columns: 1fr;
+  }
+
+  .hud {
+    height: auto;
+  }
+}
+.panel {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  overflow: hidden;
+  background: rgba(0, 0, 0, 0.22);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+}
+
+.canvasHost {
+  position: relative;
+  width: 100%;
+  height: min(70vh, 720px);
+}
+
+.hint {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  font-size: 12px;
+  background: rgba(0, 0, 0, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: rgba(232, 238, 246, 0.8);
+}
+
